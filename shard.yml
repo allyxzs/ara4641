@@ -1,0 +1,10 @@
+name: ara4641
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Circuits & Soldering Organizer — circuits & soldering organizer with cards, collections, records and shared responsibilities (ARA 4641, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4641:
+    main: src/main.cr
