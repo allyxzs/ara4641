@@ -1,0 +1,33 @@
+{
+ "n": 4641,
+ "name": "Circuits & Soldering Organizer",
+ "function": "circuits & soldering organizer with cards, collections, records and shared responsibilities",
+ "palette": "#fb8500",
+ "layout": "dial",
+ "port": 46410,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  24.0,
+  2.67,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (soldering sessions)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"34\" cy=\"36\" r=\"9\" fill=\"#fb8500\"/><circle cx=\"86\" cy=\"36\" r=\"9\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"84\" r=\"9\" fill=\"#fb8500\" opacity=\".6\"/><path d=\"M43 36 h34 M38 44 L54 76 M82 44 L66 76\" stroke=\"#fb8500\" stroke-width=\"5\"/></svg>"
+}
